@@ -1,0 +1,64 @@
+body{
+    background-image:url("../../img/fond_sophie.png");
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+    margin:0;
+}
+
+
+
+.rectangle1, .rectangle2, .rectangle3 {
+    background-color:#f38fb8;
+}
+
+.rectangle2 .titre_album1, .rectangle3 .titre_album1 { 
+    font-size:2vh; 
+    position:absolute; 
+    top:5%; 
+    color:rgb(0, 0, 0); 
+    font-weight:bold;
+} 
+
+.rectangle1 .titre_album1{
+    right:23%;
+    font-size:1.6vh; 
+    position:absolute; 
+    top:5%; 
+    color:rgb(0, 0, 0); 
+    font-weight:bold;
+}
+
+
+.rectangle3 .titre_album1{
+    right:39.5%; 
+}
+
+
+.rectangle2 .titre_album1{
+    right:42%;
+}
+
+.rectangle1 .titre_album2 { 
+    font-size:1.6vh; 
+    position:absolute; 
+    right:6%; 
+    top:5%; 
+    color:rgb(181, 22, 78); 
+    font-weight:bold;
+} 
+
+
+
+.rectangle1 .txt_under{
+    background-color:#0b1f5c;
+   
+}
+
+.rectangle2 .txt_under{
+    background-color:rgb(47, 112, 141);
+}
+
+.rectangle3 .txt_under{
+    background-color: #37487c;
+}

@@ -1,0 +1,60 @@
+body{
+    background-image:url("../../img/fond_oklou2.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#accueil {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+}
+
+.cercle1 img{
+    width: 25vw;
+    position: absolute;
+    bottom: 19vh;
+    right: 20vw;
+}
+
+.cercle2 img{
+    width: 22vw;
+    position: absolute;
+    bottom: 39vh;
+    right: 3vw;
+}
+
+.cercle3 img{
+    width: 22vw;
+    position: absolute;
+    bottom: 7vh;
+    right: 2vw;
+}
+
+
+.txt {
+    position: absolute;
+    top: 32vh;
+    left: 10vw;
+}
+
+.txt p{
+    width: 40vw;
+    color: white;
+    font-family: "Anonymous Pro";
+    font-size: 2.4vh;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.fleche{
+    width: 10vw;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -3vh;
+    display: block;
+}
+

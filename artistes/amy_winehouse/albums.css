@@ -1,0 +1,81 @@
+body{
+    background-image:url("../../img/fond_winehouse.png");
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+    margin:0;
+}
+
+.rectangle1, .rectangle2, .rectangle3 {
+    background-color:#d0acc1;
+}
+
+.rectangle1 .titre_album1, .rectangle2 .titre_album1, .rectangle3 .titre_album1 { 
+    font-size:2vh; 
+    position:absolute; 
+    top:5%; 
+    color:rgb(0, 0, 0); 
+    font-weight:bold;
+} 
+
+.rectangle1 .titre_album1{
+    right:42%;
+}
+
+
+.rectangle3 .titre_album1{
+    right:46%; 
+}
+
+
+.rectangle2 .titre_album1{
+    right:39%;
+}
+
+.rectangle2 .titre_album2 { 
+    font-size:2vh; 
+    position:absolute; 
+    right:27%; 
+    top:5%; 
+    color:rgb(197, 37, 88); 
+    font-weight:bold;
+} 
+
+.rectangle1 .txt_under{
+    background-color:#664f73;
+   
+}
+
+.rectangle2 .txt_under{
+    background-color:rgb(75, 46, 82);
+}
+
+.rectangle3 .txt_under{
+    background-color: #2f3d66;
+}
+
+
+
+.rectangle1, .rectangle2, .rectangle3 {
+    cursor: pointer; 
+    transition: transform 0.3s ease; 
+}
+
+.rectangle1:hover,
+.rectangle2:hover,
+.rectangle3:hover {
+    transform: scale(1.02); 
+}
+
+
+
+#transition-overlay {
+    position: fixed;
+    inset: 0;               
+    background-color: transparent;
+    z-index: 9999;          
+    pointer-events: none;   
+    transform: scale(0);   
+    transform-origin: center;
+}
+

@@ -1,0 +1,58 @@
+body{
+    background-image:url("../../img/fond_rouge.png");
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+    margin:0;
+}
+
+.rectangle1, .rectangle2, .rectangle3 {
+    background-color:#db6651;
+}
+
+
+.rectangle1 .titre_album1, .rectangle2 .titre_album1, .rectangle3 .titre_album1 { 
+    font-size:2vh; 
+    position:absolute; 
+    top:5%; 
+    color:rgb(47, 77, 77); 
+    font-weight:bold;
+} 
+
+.rectangle1 .titre_album1{
+    right:37%;
+}
+
+.rectangle3 .titre_album1{
+    right:30%; 
+}
+
+
+.rectangle1 .titre_album2 { 
+    font-size:2vh; 
+    position:absolute; 
+    right:27%; 
+    top:5%; 
+    color:rgb(167, 210, 225); 
+    font-weight:bold;
+} 
+
+.rectangle2 .titre_album1{
+    right:37%;
+}
+
+.rectangle1 .txt_under{
+    background-color:#ddc739;
+}
+
+.rectangle2 .txt_under{
+    background-color:rgb(47, 112, 141);
+}
+
+.rectangle3 .txt_under{
+    background-color: #37487c;
+}
+
+.rectangle1 img, .rectangle2 img, .rectangle3 img{
+    width: 60vw;
+}

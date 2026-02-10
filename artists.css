@@ -1,0 +1,75 @@
+@font-face {
+    font-family: "Horizon";
+    src: url("fonts/Horizon-Font/Horizon.woff2");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("img/page_accueil2.png");
+    background-size: cover;
+    background-position: center;
+    font-family: sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.logo img {
+    position: absolute;
+    top: 35px;
+    left: 35px;
+    width: 67px;
+}
+
+.menu {
+    position: absolute;
+    top: 40px;      
+    right: 40px;     
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    font-size: 26px;
+    text-decoration: none;
+    font-family: "Anonymous Pro";
+    margin:10px;
+}
+
+.menu .art{
+    background-color:#b82827;
+    border-radius:2px;
+    padding: 10px 15px;
+    width: 100%;
+}
+
+.table {
+    position: absolute;
+    top: 265px;    
+    left: 80px;  
+}
+
+.table table {
+    border-collapse: collapse;
+}
+
+.table td {
+    padding: 30px 80px;  
+    font-family: "Anonymous Pro";
+    font-size: 37px;
+    color: white;
+}
+
+.table a {
+    color:white;
+}
+
+.table a:hover{
+    color:#b82827;
+    transition:0.2s;
+}

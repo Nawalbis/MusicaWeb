@@ -1,0 +1,58 @@
+body{
+    background-image:url("../../img/fond_fkatwigs.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#accueil {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+}
+
+.cercle1 img{
+    width: 15vw;
+    position: absolute;
+    top: 22%;
+    right: 20vw;
+}
+
+.cercle2 img{
+    width: 15vw;
+    position: absolute;
+    bottom: 30%;
+    right: 3%;
+}
+
+.cercle3 img{
+    width: 15vw;
+    position: absolute;
+    bottom: 10%;
+    right: 22%;
+}
+
+.txt {
+    position: absolute;
+    top: 34vh;
+    left: 10%;
+}
+
+.txt p{
+    width: 40%;
+    color: white;
+    font-family: "Anonymous Pro";
+    font-size: 2.2vh;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.fleche{
+    width:10vw;
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:-3vh;
+    display:block;
+}

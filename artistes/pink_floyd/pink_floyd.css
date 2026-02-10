@@ -1,0 +1,54 @@
+body{
+    background-image:url("../../img/fond_pinkfloyd.png");
+    
+}
+
+.losange img{
+    width:14vw;
+    position:absolute;
+}
+
+.losange .img1 img{
+    left:3vw;
+    bottom:33.5vh;
+    transform: rotate(45deg);
+}
+
+.losange .img4 img{
+    left:15vw;
+    bottom:15vh;
+    transform: rotate(45deg);
+}
+
+.losange .img3 img{
+    left:26.5vw;
+    bottom:35vh;
+    transform: rotate(45deg);
+}
+
+.losange .img2 img{
+    left:14.5vw;
+    top:22vh;
+    transform: rotate(-45deg);
+}
+
+.txt{
+    font-size:2.2vh;
+    line-height:1.3;
+    margin:2vh auto;
+    color:white;
+    width:35vw;
+    height:40vh;
+    position : absolute;
+    right:8vw;
+    top:34vh;
+}
+
+.fleche{
+    width:10vw;
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:-3vh;
+    display:block;
+}

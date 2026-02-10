@@ -1,0 +1,63 @@
+body{
+    background-image:url("../../img/fond_radiohead.png");
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+    margin:0;
+}
+
+
+
+
+.rectangle1, .rectangle2, .rectangle3 {
+    background-color:#7d1616;
+}
+
+.rectangle1 .titre_album1, .rectangle2 .titre_album1, .rectangle3 .titre_album1 { 
+    font-size:2vh; 
+    position:absolute; 
+    top:5%; 
+    color:rgb(212, 224, 224); 
+    font-weight:bold;
+} 
+
+.rectangle1 .titre_album1{
+    right:48.5%;
+}
+
+.rectangle3 .titre_album1{
+    right:31.5%; 
+}
+
+
+.rectangle1 .titre_album2 { 
+    font-size:2vh; 
+    position:absolute; 
+    right:31%; 
+    top:5%; 
+    color:rgb(167, 210, 225); 
+    font-weight:bold;
+} 
+
+.rectangle2 .titre_album1{
+    right:32%;
+}
+
+
+
+.rectangle1 .titre_album2 {
+    color:rgb(167, 210, 225);
+}
+
+.rectangle1 .txt_under{
+    background-color:#0b1f5c;
+   
+}
+
+.rectangle2 .txt_under{
+    background-color:rgb(47, 112, 141);
+}
+
+.rectangle3 .txt_under{
+    background-color: #37487c;
+}

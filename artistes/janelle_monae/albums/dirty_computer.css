@@ -1,0 +1,35 @@
+body{
+    background-color:#58a2a9;
+ 
+}
+
+.nom h2{
+    color:rgb(199, 108, 47);
+    position:absolute;
+    left:-10vw;
+}
+
+.bande .txt{
+    background-color:#d0783d;
+}
+
+.bande .txt p{
+    color:white;
+}
+
+.player {
+    background: #e6307f;
+}
+
+#play {
+    background: #ba5516;
+    color: white;
+}
+
+.player h2{
+    color:rgb(255, 255, 255);
+}
+
+.player p{
+    color:#0e1c24;
+}

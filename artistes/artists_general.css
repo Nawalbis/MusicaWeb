@@ -1,0 +1,73 @@
+@font-face {
+    font-family: "Horizon";
+    src: url("../fonts/Horizon-Font/Horizon.woff2");
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Anonymous Pro", sans-serif;
+    background-color: black; 
+    min-height: 100vh;
+}
+.nom h1{
+    font-family: "Horizon", sans-serif;
+    font-size: 6vh;
+    margin-left:10vw;
+    margin-top:6vh;
+    color: white;
+    position:absolute;
+    line-height: 1.6;
+}
+
+
+.nom h2{
+    font-family: "Horizon", sans-serif;
+    font-size: 6vh;
+    margin-left:38vw;
+    margin-top:6vh;
+    position:absolute;
+    line-height: 1.6;
+    text-shadow: 0px 2px 0px white;
+}
+
+.nom h1::after {
+    content: "";
+    display: block;
+    width: 4vw;     
+    height: 0.8vh;     
+    background: white;
+    margin-top: 0.5vh;  
+}
+
+
+
+.logo img {
+    position: absolute;
+    top: 35px;
+    left: 35px;
+    width: 67px;
+}
+
+
+.menu {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    font-size: 28px;
+    text-decoration: none;
+    font-family: "Anonymous Pro";
+    margin: 5px 0;
+}
+
+
+
+

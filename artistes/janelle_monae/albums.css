@@ -1,0 +1,54 @@
+body{
+    background-image:url("../../img/fond_oklou2.png");
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    height: 100vh;
+}
+
+.rectangle1, .rectangle2, .rectangle3 {
+    background-color:#58a2a9;
+}
+
+.rectangle1 .titre_album1, .rectangle2 .titre_album1, .rectangle3 .titre_album1 { 
+    font-size:2vh; 
+    position:absolute; 
+    top:5%; 
+    color:rgb(0, 0, 0); 
+    font-weight:bold;
+} 
+
+.rectangle1 .titre_album1{
+    right:24%;
+}
+
+
+.rectangle3 .titre_album1{
+    right:17%; 
+}
+
+
+.rectangle2 .titre_album1{
+    right:27%;
+}
+
+.rectangle1 .titre_album2 {
+    color:rgb(167, 210, 225);
+}
+
+.rectangle1 .txt_under{
+    background-color:#0b1f5c;
+   
+}
+
+.rectangle2 .txt_under{
+    background-color:rgb(47, 112, 141);
+}
+
+.rectangle3 .txt_under{
+    background-color: #37487c;
+}
+
+
+
+

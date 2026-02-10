@@ -1,0 +1,86 @@
+body{
+    background-image:url("../../img/fond_fkatwigs.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.rectangle1, .rectangle2, .rectangle3 {
+    background-color:#d0acc1;
+}
+
+.rectangle1 .titre_album1, .rectangle2 .titre_album1, .rectangle3 .titre_album1 { 
+    font-size:2vh; 
+    position:absolute; 
+    top:5%; 
+    color:rgb(0, 0, 0); 
+    font-weight:bold;
+} 
+
+.rectangle1 .titre_album1{
+    right:34%;
+}
+
+
+.rectangle3 .titre_album1{
+    right:35%; 
+}
+
+
+.rectangle2 .titre_album1{
+    right:40%;
+}
+
+
+
+
+.rectangle1 .txt_under{
+    background-color:#741a7c;
+   
+}
+
+.rectangle2 .txt_under{
+    background-color:rgb(100, 158, 185);
+}
+
+.rectangle3 .txt_under{
+    background-color: #8e3d7d;
+}
+
+.fleche_gauche img{
+    width:4vw;
+    position:absolute;
+    left:0.5%;
+    bottom:44%;
+    z-index:999;
+    cursor:pointer
+}
+
+.fleche_droite img{
+    width:4vw;
+    position:absolute;
+    right:0.5%;
+    bottom:44.7%;
+    z-index:999;
+    cursor:pointer;
+}
+
+.fleche_clic img{
+    width:12vw;
+    position:absolute;
+    right:29.4%;
+    bottom:13.5%;
+    z-index:999;
+    cursor:pointer;
+}
+
+.fleche_clic p{
+    font-family:"Anonymous Pro";
+    font-size:2.3vh;
+    color:white;
+    position:absolute;
+    bottom:14.2%;
+    right:30.2%;
+    z-index:998;
+}

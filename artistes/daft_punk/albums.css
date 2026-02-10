@@ -1,0 +1,63 @@
+body{
+    background-image:url("../../img/fond_daftpunk.png");
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+    margin:0;
+}
+
+
+.rectangle1, .rectangle2, .rectangle3 {
+    background-color:#7d1616;
+}
+
+.rectangle1 .titre_album1, .rectangle2 .titre_album1, .rectangle3 .titre_album1 { 
+    font-size:2vh; 
+    position:absolute; 
+    top:5%; 
+    color:rgb(214, 204, 204); 
+    font-weight:bold;
+} 
+
+.rectangle1 .titre_album1{
+    right:29%;
+}
+
+
+.rectangle3 .titre_album1{
+    right:38%; 
+}
+
+
+.rectangle2 .titre_album1{
+    right:36%;
+}
+
+.rectangle1 .titre_album2 { 
+    font-size:2vh; 
+    position:absolute; 
+    right:12%; 
+    top:5%; 
+    color:rgb(114, 181, 206); 
+    font-weight:bold;
+} 
+
+
+.rectangle1 .titre_album2 {
+    color:rgb(167, 210, 225);
+}
+
+.rectangle1 .txt_under{
+    background-color:#0b1f5c;
+   
+}
+
+.rectangle2 .txt_under{
+    background-color:rgb(47, 112, 141);
+}
+
+.rectangle3 .txt_under{
+    background-color: #37487c;
+}
+
+

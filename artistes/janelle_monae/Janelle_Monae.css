@@ -1,0 +1,46 @@
+@font-face {
+    font-family: "Horizon";
+    src: url("../../fonts/Horizon-Font/Horizon.woff2");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+body{
+    background-image: url("../../img/fond_janelle.png");
+    background-size: cover;
+    background-position: center;
+    margin:0;
+    padding:0;
+    height:100vh;
+}
+
+
+.accueil img{
+    width: 28vw;           
+    position:absolute;
+    top: 30vh;
+    left: 10vw;
+}
+
+
+.accueil p{
+    font-family:"Anonymous Pro";
+    font-size: 2.2vh;      
+    width: 32vw;            
+    color:white;
+    position:absolute;
+    top: 32vh;
+    right: 12vw;
+    line-height:1.3;
+}
+
+
+.fleche{
+    width: 10vw;            
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom: -3vh;
+    display:block;
+}

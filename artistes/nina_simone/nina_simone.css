@@ -1,0 +1,41 @@
+body{
+    background-image:url("../../img/fond_orange.png");
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+    margin:0;
+}
+
+.bande .img1 img {
+    position: absolute;
+    right:8.5vw;
+    bottom:27vh;
+    width:32vw;
+}
+
+.bande .txt{
+    background-color:#b86a22;
+    width:40vw;
+    height:40vh;
+    position : absolute;
+    left:8vw;
+    top:38vh;
+    border-radius:4px;
+}
+
+.bande .txt p{
+    color:white;
+    font-size:2.2vh;
+    line-height:1.3;
+    width:90%;
+    margin: 2vh auto;
+}
+
+.fleche{
+    width:10vw;
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:-3vh;
+    display:block;
+}
